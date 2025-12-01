@@ -1,0 +1,30 @@
+# Language Detection
+langdetect==1.0.9
+
+# Graphs / AST Visualization
+networkx==3.2.1
+matplotlib==3.9.2
+
+# Numerical + ML utilities
+numpy==1.26.4
+scikit-learn==1.5.0
+
+# Deep learning (optional but required if you later replace dummy encoder/decoder with Transformer/GNN)
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# Code formatting (postprocessing, optional but recommended)
+black==24.8.0           # Python formatter
+clang-format==18.1.8    # C/C++ formatter
+google-java-format==1.22.0  # Java formatter (needs JAR wrapper)
+
+# Misc (parsing + subprocess handling)
+tree-sitter==0.20.4     # Universal parser (optional, expands C/C++/Java parsing beyond regex/ast)
+
+javalang
+langdetect==1.0.9
+networkx==3.2.1
+matplotlib==3.9.2
+numpy==1.26.4
+scikit-learn==1.5.0
