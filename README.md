@@ -1,52 +1,169 @@
-# CodeGen
+# Multi-Language Code Generation with Semantic Consistency
 
-Multilanguage Code Generation with Semantic Consistency
+## Project Overview
 
-This project translates source code between multiple programming languages (Python, Java, C, C++) while preserving its logic and meaning.
-It uses semantic analysis (AST, IR, and type inference) to ensure functional correctness, not just syntax conversion.
+This project is a cross-language code translation system that translates programs between **Python, Java, C, and C++** while preserving their original logic and behavior.
 
-Input Code → Parsing → Semantic Analysis → Code Generation → Validation → Post-Processing → Evaluation & Visualization
+Instead of performing simple syntax conversion, the system uses **Abstract Syntax Trees (AST)**, **Intermediate Representation (IR)**, and **semantic analysis** to understand the source program before generating equivalent code in the target language. The translated code is then validated through compilation and execution to ensure functional correctness.
 
-Extracts AST & IR from source code
+---
 
-Performs semantic & type analysis
+# Problem Statement
 
-Generates equivalent code in target language
+Developers often need to migrate software between programming languages. Existing syntax-based translators may generate syntactically correct code but often fail to preserve the original program logic.
 
-Validates correctness through execution tests
+The objective of this project is to build a multilingual code translation system that maintains semantic consistency while generating readable and functionally correct code.
 
-Produces polished, idiomatic output code
+---
 
-Evaluates accuracy, execution success & translation time
+# Features
 
+* Supports Python, Java, C, and C++ translation
+* AST-based source code parsing
+* Intermediate Representation (IR) generation
+* Semantic and type analysis
+* Code generation in target language
+* Compilation and execution-based validation
+* Translation accuracy evaluation
+* Translation time measurement
+* Execution success validation
 
-# Modules
+---
 
-Input Parsing
+# Project Workflow
 
-Semantic Analysis
+1. Accept source code
+2. Parse source code into AST
+3. Perform semantic and type analysis
+4. Generate Intermediate Representation (IR)
+5. Generate equivalent target language code
+6. Compile and validate translated code
+7. Evaluate translation performance
+8. Display translated output
 
-Code Generation & Validation
+---
 
-Post-Processing & Idiomatic Polishing
+# Project Architecture
 
-Evaluation & Visualization
+```text
+           Source Code
+                │
+                ▼
+        Input Parsing (AST)
+                │
+                ▼
+       Semantic Analysis
+                │
+                ▼
+ Intermediate Representation
+                │
+                ▼
+        Code Generation
+                │
+                ▼
+      Validation & Testing
+                │
+                ▼
+      Translated Source Code
+```
 
+---
 
 # Technologies Used
 
-Language: Python
+### Programming Language
 
-Libraries: AST, Tree-Sitter, NumPy, Matplotlib, NetworkX
+* Python
 
-Tools: GCC, G++, Javac for validation
+### Libraries
 
+* AST
+* Tree-Sitter
+* NumPy
+* Matplotlib
+* NetworkX
+
+### Validation Tools
+
+* GCC
+* G++
+* Javac
+
+---
+
+# Benchmark Programs
+
+Instead of a traditional machine learning dataset, the project uses **10+ benchmark programs** written in multiple programming languages to evaluate translation quality.
+
+Languages include:
+
+* Python
+* Java
+* C
+* C++
+
+---
+
+# Translation Process
+
+* Parse source code into AST
+* Extract semantic information
+* Generate Intermediate Representation
+* Perform semantic validation
+* Generate target language code
+* Compile translated code
+* Execute translated program
+* Verify functional correctness
+
+---
 
 # Evaluation Metrics
 
-Translation Accuracy (%)
+| Metric               | Result                  |
+| -------------------- | ----------------------- |
+| Translation Accuracy | ~70%                    |
+| Benchmark Programs   | 10+                     |
+| Validation           | Compilation & Execution |
 
-Execution Success Rate (%)
+---
 
-Translation Time (seconds) (future): PyTorch, Transformers
+# Modules
 
+### Input Parsing
+
+* Parses source code
+* Generates AST
+
+### Semantic Analysis
+
+* Type inference
+* Control flow analysis
+* Data flow analysis
+
+### Code Generation
+
+* Converts IR into target language
+* Generates equivalent source code
+
+### Validation
+
+* Compiles translated code
+* Executes translated program
+* Checks functional correctness
+
+### Evaluation
+
+* Translation Accuracy
+* Execution Success Rate
+* Translation Time
+
+---
+
+# Results
+
+* Developed a multilingual code translation system.
+* Preserved semantic consistency using AST and IR.
+* Supported Python, Java, C, and C++ translation.
+* Achieved approximately **70% translation accuracy** across **10+ benchmark programs**.
+* Validated translated code through compilation and execution.
+* Selected for conference presentation for its contribution to automated code translation.
